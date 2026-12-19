@@ -22,8 +22,8 @@
 
 | รายวิชา | GitHub Notebook | Google Colab |
 |---|---|---|
-| DS512/513 | [เปิด Notebook](Bike_Sharing_Project_DS512_OK.ipynb) | [Open in Colab](https://colab.research.google.com/github/wararit-panichkitkosolkul/bike-sharing-DS512/blob/main/Bike_Sharing_Project_DS512_OK.ipynb) |
-| DS514/515 | [เปิด Notebook](Bike_Sharing_Project_DS514_OK.ipynb) | [Open in Colab](https://colab.research.google.com/github/wararit-panichkitkosolkul/bike-sharing-DS512/blob/main/Bike_Sharing_Project_DS514_OK.ipynb) |
+| DS512/513 | [เปิด Notebook](Bike_Sharing_Project_DS512_OK.ipynb) | 
+| DS514/515 | [เปิด Notebook](Bike_Sharing_Project_DS514_OK.ipynb) |
 
 ---
 
