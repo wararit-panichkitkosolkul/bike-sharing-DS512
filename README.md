@@ -399,7 +399,7 @@ DS512 ช่วยระบุว่าเวลา ฤดูกาล สภา
 | Polynomial Regression | เพิ่มกำลังสองและปฏิสัมพันธ์ของ features (Degree 2) |
 | Ridge Regression | Polynomial Degree 2 + L2 regularization; α = 0.5 |
 | LASSO Regression | Polynomial Degree 2 + L1 regularization; α = 0.5; max_iter = 100000 |
-| Decision Tree Regression | แบ่งข้อมูลตามเงื่อนไขแบบต้นไม้; Max Depth = 10, min_samples_split = 10 ในตารางสรุปล่าสุด |
+| Decision Tree Regression | แบ่งข้อมูลตามเงื่อนไขแบบต้นไม้; Max Depth = 10, min_samples_split = 10 |
 
 Ridge และ LASSO ทดลองค่า α = 0.01, 0.1, 0.5, 1, 5, 10 ส่วน Decision Tree ทดลอง max_depth = 2, 3, 5, 8, 10, 15 ตาม Notebook โดย LASSO สามารถทำให้สัมประสิทธิ์บางตัวเป็นศูนย์ จึงช่วยลดความซับซ้อนของตัวแบบได้
 
