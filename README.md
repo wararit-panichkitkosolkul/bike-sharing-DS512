@@ -294,7 +294,7 @@ DS512 ช่วยระบุว่าเวลา ฤดูกาล สภา
 | **DOI** | [10.24432/C5W894](https://doi.org/10.24432/C5W894) |
 | **สิทธิการใช้งาน** | CC BY 4.0 โดยต้องให้เครดิตแหล่งข้อมูล |
 
-ไฟล์ที่ Notebook อ่านจริงคือ `Bike_Sharing_Data.csv` จาก Google Drive ซึ่งจัดเตรียมจากข้อมูลรายวัน 731 ระเบียนของ [UCI Bike Sharing Dataset](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset)
+ไฟล์ที่อ่านจริงคือ `Bike_Sharing_Data.csv` จาก Google Drive ซึ่งจัดเตรียมจากข้อมูลรายวัน 731 ระเบียนของ [UCI Bike Sharing Dataset](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset)
 
 ## 4. Data Dictionary
 
@@ -387,13 +387,6 @@ DS512 ช่วยระบุว่าเวลา ฤดูกาล สภา
 4. **Categorical Encoding:** ใช้ OneHotEncoder กับตัวแปรเชิงกลุ่ม
 5. **Feature Engineering:** สร้าง PolynomialFeatures(degree=2, include_bias=False) สำหรับตัวแบบที่ใช้พจน์กำลังสองและปฏิสัมพันธ์
 6. **Train/Test Split:** แบ่งข้อมูล 80:20 (584 และ 147 วันตามลำดับ) ตามลำดับเวลา (shuffle=False)
-
-| การแบ่งข้อมูลที่พบใน Notebook | โมเดล |
-|---|---|
-| Chronological split (`shuffle=False`) | Linear Regression |
-| Random split (`random_state=42`; ค่าเริ่มต้น shuffle=True) | Polynomial, Ridge, LASSO และผลการทดลองปรับความลึกของ Decision Tree ที่ใช้ในตารางสรุป |
-
-> **ข้อควรระวังด้านระเบียบวิธี:** Notebook fit scaler และ encoder บนข้อมูลทั้งหมดก่อนแบ่งชุดข้อมูล ซึ่งอาจเกิด preprocessing leakage และมีการเลือก hyperparameters จาก test set โดยตรง อีกทั้งวิธีการแบ่งข้อมูลไม่เหมือนกัน จึงควรปรับปรุงเป็นการแบ่งตามเวลาเดียวกันทุกโมเดล แล้ว fit preprocessing เฉพาะชุดฝึกสอน ใช้ TimeSeriesSplit หรือ validation ตามเวลาในการปรับ hyperparameters และประเมิน test set เพียงครั้งเดียว
 
 ## 7. การพัฒนาโมเดล (Model Development)
 
