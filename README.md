@@ -21,9 +21,10 @@
 ## Notebook ต้นฉบับ
 
 | รายวิชา | GitHub Notebook | 
-|---|---|---|
+|---|---|
 | DS512/513 | [เปิด Notebook](Bike_Sharing_Project_DS512_OK.ipynb) | 
-| DS514/515 | [เปิด Notebook](Bike_Sharing_Project_DS514_OK.ipynb) |
+| DS514/515 | [เปิด Notebook](Bike_Sharing_Project_DS514_OK.ipynb) | 
+
 
 ---
 
