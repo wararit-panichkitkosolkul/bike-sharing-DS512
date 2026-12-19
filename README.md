@@ -1,6 +1,9 @@
 # 🚲 Capital Bikeshare | Data Analytics & Data Science
 
-## การวิเคราะห์ข้อมูลเชิงลึกและการพยากรณ์จำนวนครั้งการเช่าจักรยานสาธารณะรายวัน (ค.ศ. 2011–2012)
+## การวิเคราะห์ปัจจัยเชิงสภาพอากาศ และการเปรียบเทียบตัวแบบการเรียนรู้ของเครื่องเพื่อพยากรณ์จำนวนครั้ง
+การเช่าจักรยานสาธารณะรายวัน
+<img width="3456" height="248" alt="image" src="https://github.com/user-attachments/assets/e94dd62f-bc76-48cd-b9ae-1a0869e53fb1" />
+
 
 โครงงานศึกษาระบบ Capital Bikeshare โดยบูรณาการ **Data Analytics (DS512/513)** เพื่อค้นหารูปแบบและปัจจัยที่สัมพันธ์กับการใช้บริการ กับ **Data Science (DS514/515)** เพื่อพัฒนาตัวแบบพยากรณ์ความต้องการใช้บริการในระดับรายวัน ผลที่ได้เป็นข้อมูลประกอบการวางแผนจัดสรรทรัพยากรและกิจกรรมส่งเสริมการใช้จักรยานอย่างมีประสิทธิภาพ
 
@@ -539,4 +542,4 @@ Notebook สร้างฟังก์ชัน `predict_bike_rentals()` ซึ
 - [DS512/513 — Data Analytics Notebook](https://github.com/wararit-panichkitkosolkul/bike-sharing-DS512/blob/main/Bike_Sharing_Project_DS512_OK.ipynb)
 - [DS514/515 — Data Science Notebook](https://github.com/wararit-panichkitkosolkul/bike-sharing-DS512/blob/main/Bike_Sharing_Project_DS514_OK.ipynb)
 
-กราฟประกอบทั้งหมดเป็นผลลัพธ์ Python และ Tableau ที่ดึงมาจาก Notebook ต้นฉบับทั้งสองวิชา ไม่ใช่กราฟจำลอง
+กราฟประกอบทั้งหมดเป็นผลลัพธ์ Python และ Tableau 
