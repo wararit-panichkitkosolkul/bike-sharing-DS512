@@ -53,6 +53,31 @@
 
 ---
 
+## 📊 ผลการทดลองที่สำคัญ
+
+### เปรียบเทียบตัวแบบ (DS514)
+| ตัวแบบ | Test RMSE | Test R² |
+|---|---:|---:|
+| Linear Regression | 1,103.67 | 0.653 |
+| Polynomial (Degree 2) | 788.39 | 0.845 |
+| Ridge (α = 0.5) | 706.35 | 0.876 |
+| **LASSO (α = 0.5) ✓ ที่เลือก** | **674.10** | **0.887** |
+| Decision Tree (depth = 10) | 820.66 | 0.832 |
+
+<p align="center">
+  <img src="images/test_rmse.png" width="48%" alt="Test RMSE">
+  <img src="images/test_r2.png" width="48%" alt="Test R²">
+</p>
+
+### ผลการวิเคราะห์ (DS512)
+<p align="center">
+  <img src="images/yearly_avg.png" width="48%" alt="Yearly average">
+  <img src="images/correlation.png" width="48%" alt="Correlation">
+</p>
+<p align="center">
+  <img src="images/user_type.png" width="60%" alt="User type">
+</p>
+
 ## 🔄 ขั้นตอนการทำงาน
 
 ```
