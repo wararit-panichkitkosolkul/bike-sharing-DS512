@@ -524,7 +524,17 @@ Notebook สร้างฟังก์ชัน `predict_bike_rentals()` ซึ
 ## แหล่งอ้างอิง (References)
 
 - Fanaee-T, H. (2013). *Bike Sharing*. UCI Machine Learning Repository. [https://doi.org/10.24432/C5W894](https://doi.org/10.24432/C5W894). CC BY 4.0.
-- [DS512/513 — Data Analytics Notebook](https://github.com/wararit-panichkitkosolkul/bike-sharing-DS512/blob/main/Bike_Sharing_Project_DS512_OK.ipynb)
-- [DS514/515 — Data Science Notebook](https://github.com/wararit-panichkitkosolkul/bike-sharing-DS512/blob/main/Bike_Sharing_Project_DS514_OK.ipynb)
 
+- Géron, A. (2022). Hands-on machine learning with Scikit-Learn, Keras, and TensorFlow: Concepts, tools, and techniques to build intelligent systems (3rd ed.). O'Reilly Media.
+
+- Hyndman, R. J., & Athanasopoulos, G. (2021). Forecasting: Principles and practice (3rd ed.). OTexts.
+
+- James, G., Witten, D., Hastie, T., Tibshirani, R., & Taylor, J. (2023). An introduction to statistical learning: With applications in Python. Springer.
+
+- McKinney, W. (2022). Python for data analysis: Data wrangling with pandas, NumPy, and Jupyter (3rd ed.). O'Reilly Media.
+
+- Provost, F., & Fawcett, T. (2013). Data science for business: What you need to know about data mining and data-analytic thinking. O'Reilly Media.
+
+
+## หมายเหตุ:  
 กราฟประกอบทั้งหมดเป็นผลลัพธ์ Python และ Tableau 
